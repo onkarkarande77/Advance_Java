@@ -1,14 +1,18 @@
 package com.cust;
 
 public class CustomerBean {
-	
+	//prop
 	private String custId;
 	private String custName;
 	
 	public CustomerBean() {
+		super();  
 		super();
-	}
+	} 
 	
+		super(); 
+	} 
+	 
 	public CustomerBean(String custId, String custName) {
 		super();
 		this.custId = custId;
