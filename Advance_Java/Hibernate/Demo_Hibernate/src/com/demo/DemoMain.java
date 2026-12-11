@@ -8,7 +8,7 @@ import org.hibernate.cfg.Configuration;
 public class DemoMain { 
 
 public class DemoMain {
-  
+   
 public class DemoMain { 
  
 	@SuppressWarnings("deprecation")
