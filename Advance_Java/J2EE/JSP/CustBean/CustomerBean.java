@@ -4,7 +4,7 @@ public class CustomerBean {
 	//prop
 	private String custId;
 	private String custName;
-	
+	 
 	public CustomerBean() {
 		super();  
 		super();
